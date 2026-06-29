@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Conversor de Moedas</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+</head>
+<body>
+ 
+<header>
+    <h1>Conversor de Moedas</h1>
+    <h4>Venha converter suas moedas</h4>
+</header>
+ 
+<main>
+ 
+<label>Valor em Reais:</label>
+<input type="text" id="valor">
+ 
+<label>Escolha a moeda:</label>
+ 
+<select id="moeda">
+    <option value="dolar">Dólar</option>
+    <option value="euro">Euro</option>
+    <option value="lira">Lira Turca</option>
+</select>
+ 
+<button onclick="converter()">
+    Converter
+</button>
+ 
+<h2 id="nomePais"></h2>
+ 
+<img id="bandeira">
+ 
+<h2 id="resultado"></h2>
+ 
+<p id="erro"></p>
+ 
+</main>
+ 
+<footer>
+    Desenvolvido por Thiago Neves
+</footer>
+ 
+</body>
+</html>
